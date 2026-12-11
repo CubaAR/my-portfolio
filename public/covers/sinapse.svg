@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <defs>
+    <linearGradient id="bgSinapse" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0c1222"/>
+      <stop offset="100%" stop-color="#132a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bgSinapse)"/>
+  <rect x="64" y="48" width="672" height="324" rx="16" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="80" y="68" width="148" height="284" rx="10" fill="#111c33"/>
+  <circle cx="106" cy="96" r="12" fill="#10b981" opacity="0.2"/>
+  <path d="M106 90 V102 M100 96 H112" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="126" y="100" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="bold">SINAPSE</text>
+  <rect x="94" y="128" width="120" height="24" rx="6" fill="#1e3a8a"/>
+  <text x="106" y="144" fill="#bfdbfe" font-family="sans-serif" font-size="10">Outpatient (OPD)</text>
+  <text x="106" y="178" fill="#94a3b8" font-family="sans-serif" font-size="10">Inpatient (IPD)</text>
+  <text x="106" y="206" fill="#94a3b8" font-family="sans-serif" font-size="10">Pharmacy</text>
+  <text x="106" y="234" fill="#94a3b8" font-family="sans-serif" font-size="10">Role Permissions</text>
+  <text x="106" y="262" fill="#94a3b8" font-family="sans-serif" font-size="10">Billing &amp; Claims</text>
+  <!-- Top Metric Boxes -->
+  <rect x="246" y="68" width="146" height="72" rx="10" fill="#132238" stroke="#1e3a5f"/>
+  <text x="262" y="92" fill="#94a3b8" font-family="sans-serif" font-size="10">ERPNEXT STACK</text>
+  <text x="262" y="122" fill="#34d399" font-family="monospace" font-size="20" font-weight="bold">v16</text>
+  <rect x="408" y="68" width="146" height="72" rx="10" fill="#132238" stroke="#1e3a5f"/>
+  <text x="424" y="92" fill="#94a3b8" font-family="sans-serif" font-size="10">WORKFLOWS</text>
+  <text x="424" y="122" fill="#818cf8" font-family="monospace" font-size="20" font-weight="bold">OPD/IPD</text>
+  <rect x="570" y="68" width="146" height="72" rx="10" fill="#132238" stroke="#1e3a5f"/>
+  <text x="586" y="92" fill="#94a3b8" font-family="sans-serif" font-size="10">RUNTIME</text>
+  <text x="586" y="122" fill="#f8fafc" font-family="monospace" font-size="20" font-weight="bold">Docker</text>
+  <!-- Workflow Rows -->
+  <rect x="246" y="158" width="470" height="194" rx="10" fill="#111c33" stroke="#1e3a5f"/>
+  <rect x="264" y="182" width="434" height="28" rx="6" fill="#1e293b"/>
+  <rect x="264" y="222" width="434" height="28" rx="6" fill="#162235"/>
+  <rect x="264" y="262" width="434" height="28" rx="6" fill="#1e293b"/>
+  <rect x="264" y="302" width="434" height="28" rx="6" fill="#162235"/>
+  <circle cx="284" cy="196" r="5" fill="#10b981"/>
+  <circle cx="284" cy="236" r="5" fill="#818cf8"/>
+  <circle cx="284" cy="276" r="5" fill="#10b981"/>
+  <circle cx="284" cy="316" r="5" fill="#38bdf8"/>
+</svg>

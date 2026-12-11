@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <defs>
+    <linearGradient id="bgReallist" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bgReallist)"/>
+  <rect x="64" y="48" width="672" height="324" rx="16" fill="#0b1120" stroke="#312e81" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <rect x="84" y="68" width="632" height="42" rx="10" fill="#111827"/>
+  <circle cx="108" cy="89" r="7" fill="#6366f1"/>
+  <text x="124" y="93" fill="#e2e8f0" font-family="sans-serif" font-size="13" font-weight="bold">REALLIST</text>
+  <rect x="480" y="77" width="108" height="24" rx="6" fill="#1e293b"/>
+  <text x="496" y="93" fill="#94a3b8" font-family="monospace" font-size="10">Filter: Active</text>
+  <rect x="600" y="77" width="96" height="24" rx="6" fill="#4f46e5"/>
+  <text x="618" y="93" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">+ Listing</text>
+  <!-- Property Cards -->
+  <rect x="84" y="128" width="198" height="224" rx="12" fill="#111827" stroke="#1e293b"/>
+  <rect x="96" y="140" width="174" height="96" rx="8" fill="#1e293b"/>
+  <path d="M150 202 L183 166 L216 202 V216 H150 Z" fill="#6366f1" opacity="0.35"/>
+  <path d="M144 204 L183 164 L222 204" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="96" y="250" width="110" height="12" rx="4" fill="#cbd5e1" opacity="0.8"/>
+  <rect x="96" y="272" width="150" height="8" rx="4" fill="#475569"/>
+  <rect x="96" y="294" width="76" height="22" rx="6" fill="#312e81"/>
+  <text x="108" y="309" fill="#c7d2fe" font-family="monospace" font-size="10">Verified</text>
+
+  <rect x="301" y="128" width="198" height="224" rx="12" fill="#111827" stroke="#1e293b"/>
+  <rect x="313" y="140" width="174" height="96" rx="8" fill="#1e293b"/>
+  <rect x="376" y="158" width="48" height="58" rx="4" fill="#10b981" opacity="0.28" stroke="#34d399" stroke-width="2"/>
+  <rect x="313" y="250" width="124" height="12" rx="4" fill="#cbd5e1" opacity="0.8"/>
+  <rect x="313" y="272" width="142" height="8" rx="4" fill="#475569"/>
+  <rect x="313" y="294" width="88" height="22" rx="6" fill="#064e3b"/>
+  <text x="325" y="309" fill="#6ee7b7" font-family="monospace" font-size="10">REST Sync</text>
+
+  <rect x="518" y="128" width="198" height="224" rx="12" fill="#111827" stroke="#1e293b"/>
+  <rect x="530" y="140" width="174" height="96" rx="8" fill="#1e293b"/>
+  <circle cx="617" cy="188" r="24" fill="#38bdf8" opacity="0.2" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M607 188 L614 195 L629 180" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="530" y="250" width="116" height="12" rx="4" fill="#cbd5e1" opacity="0.8"/>
+  <rect x="530" y="272" width="148" height="8" rx="4" fill="#475569"/>
+  <rect x="530" y="294" width="96" height="22" rx="6" fill="#1e293b"/>
+  <text x="542" y="309" fill="#93c5fd" font-family="monospace" font-size="10">Hook Form</text>
+</svg>

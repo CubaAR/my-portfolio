@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)" />
+  <rect x="52" y="46" width="696" height="358" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Kanban Columns -->
+  <rect x="76" y="74" width="150" height="302" rx="10" fill="#111827" stroke="#1f2937" />
+  <rect x="242" y="74" width="150" height="302" rx="10" fill="#111827" stroke="#1f2937" />
+  <rect x="408" y="74" width="150" height="302" rx="10" fill="#111827" stroke="#312e81" />
+  <rect x="574" y="74" width="150" height="302" rx="10" fill="#111827" stroke="#065f46" />
+  <text x="90" y="100" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="bold">WISHLIST (4)</text>
+  <text x="256" y="100" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="bold">APPLIED (9)</text>
+  <text x="422" y="100" fill="#a5b4fc" font-family="sans-serif" font-size="11" font-weight="bold">INTERVIEW (3)</text>
+  <text x="588" y="100" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="bold">OFFER (2)</text>
+  <rect x="88" y="118" width="126" height="62" rx="8" fill="#1e293b" />
+  <rect x="98" y="132" width="76" height="8" rx="4" fill="#cbd5e1" />
+  <rect x="98" y="150" width="52" height="16" rx="4" fill="#334155" />
+  <rect x="88" y="192" width="126" height="62" rx="8" fill="#1e293b" />
+  <rect x="98" y="206" width="88" height="8" rx="4" fill="#cbd5e1" />
+  <rect x="254" y="118" width="126" height="62" rx="8" fill="#1e293b" />
+  <rect x="264" y="132" width="80" height="8" rx="4" fill="#cbd5e1" />
+  <rect x="264" y="150" width="56" height="16" rx="4" fill="#312e81" />
+  <rect x="420" y="118" width="126" height="72" rx="8" fill="#1e1b4b" stroke="#6366f1" />
+  <rect x="430" y="132" width="90" height="8" rx="4" fill="#e0e7ff" />
+  <rect x="430" y="152" width="64" height="18" rx="9" fill="#4f46e5" />
+  <text x="462" y="164" text-anchor="middle" fill="#fff" font-family="monospace" font-size="9">92% Match</text>
+  <rect x="586" y="118" width="126" height="72" rx="8" fill="#064e3b" stroke="#10b981" />
+  <rect x="596" y="132" width="86" height="8" rx="4" fill="#d1fae5" />
+  <rect x="596" y="152" width="66" height="18" rx="9" fill="#10b981" />
+  <text x="629" y="164" text-anchor="middle" fill="#022c22" font-family="monospace" font-size="9">Demo Mode</text>
+</svg>
