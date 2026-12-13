@@ -9,7 +9,7 @@ export const projects = [
     coverImage: '/covers/nexus.svg',
     stack: ['React.js', 'Tailwind CSS', 'Modular Architecture', 'Vercel'],
     liveUrl: '',
-    repoUrl: 'https://github.com/cubaar',
+    repoUrl: 'https://github.com/CubaAR/nexus-admin-dashboard',
     problem:
       'Operations dashboards often degrade into tightly coupled monoliths with prop drilling and inconsistent table states.',
     solution:
@@ -28,7 +28,7 @@ export const projects = [
   },
   {
     id: 'job-finder-crm',
-    title: 'Job Finder & Application CRM',
+    title: 'OfferPath – Job Finder & Application CRM',
     tagline:
       'Pipeline CRM with Kanban/table views, Recharts funnel analytics, and instant Demo Mode.',
     category: 'Full-Stack',
@@ -36,7 +36,7 @@ export const projects = [
     coverImage: '/covers/jobfinder.svg',
     stack: ['React 19', 'Tailwind CSS', 'Supabase PostgreSQL', 'Recharts', 'React Hook Form'],
     liveUrl: '',
-    repoUrl: 'https://github.com/cubaar',
+    repoUrl: 'https://github.com/CubaAR/offer-path',
     problem:
       'Tracking multi-stage applications across spreadsheets obscures funnel bottlenecks and blocks instant recruiter previews behind login walls.',
     solution:
